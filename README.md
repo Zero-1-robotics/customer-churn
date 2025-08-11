@@ -1,2 +1,2 @@
-# customer churn
+# customer churn prediction model 
 
